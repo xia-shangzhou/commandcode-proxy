@@ -8,3 +8,8 @@ stdout.txt
 stderr.txt
 captured-requests/
 
+
+# local fork artifacts
+commandcode-proxy-fork.bundle
+patches/
+

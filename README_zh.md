@@ -1,5 +1,7 @@
 # Command Code Proxy
 
+> **本仓库说明**：这是 [MAXeaglet/commandcode-proxy](https://github.com/MAXeaglet/commandcode-proxy) 的社区维护分支，基于 [xelr233/commandcode-proxy](https://github.com/xelr233/commandcode-proxy) 的 `master`（已整合 PR #77 的 1.96.2 API v1 适配与自动版本刷新），并合并了上游未合入的社区修复 PR #74、#73、#68、#72、#71。上游停更后由本仓库继续跟进；问题与 PR 欢迎提交到这里。
+
 > [English Docs](README.md)
 
 将 Command Code API 转换为 OpenAI / Anthropic 兼容接口的反代代理。单文件，零外部依赖。

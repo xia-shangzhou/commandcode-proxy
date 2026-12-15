@@ -1,5 +1,7 @@
 # Command Code Proxy
 
+> **About this repository**: Community-maintained fork of [MAXeaglet/commandcode-proxy](https://github.com/MAXeaglet/commandcode-proxy), based on [xelr233/commandcode-proxy](https://github.com/xelr233/commandcode-proxy) `master` (already includes PR #77 for Command Code 1.96.2 API v1 and automatic CLI version refresh), with additional upstream community fixes merged: PR #74, #73, #68, #72, #71. Issues and PRs are welcome here.
+
 > [中文文档](README_zh.md)
 
 A reverse proxy that converts Command Code API to OpenAI / Anthropic compatible endpoints. Single file, zero external dependencies.
